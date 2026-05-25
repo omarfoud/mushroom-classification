@@ -8,7 +8,7 @@ This repository contains a machine learning pipeline to classify mushrooms as **
 - `train.csv`: Training dataset containing physical characteristics and the target classification (`class`).
 - `test.csv`: Test dataset for which predictions need to be generated.
 - `submission.csv`: Generated output containing the predictions for the test dataset.
-- `requirements.txt` / `req.txt`: File listing all dependencies required to run the project.
+- `requirements.txt`: File listing all dependencies required to run the project.
 
 ## Dataset
 
