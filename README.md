@@ -10,6 +10,14 @@ This repository contains a machine learning pipeline to classify mushrooms as **
 - `submission.csv`: Generated output containing the predictions for the test dataset.
 - `requirements.txt` / `req.txt`: File listing all dependencies required to run the project.
 
+## Dataset
+
+The dataset is from the Kaggle Playground Series S4E8 competition:
+
+🔗 **[Download the data here](https://www.kaggle.com/competitions/playground-series-s4e8/data)**
+
+Download `train.csv` and `test.csv` from the link above and place them in the project root directory.
+
 ## Features & Pipeline Workflow
 
 1. **Data Preprocessing**:
