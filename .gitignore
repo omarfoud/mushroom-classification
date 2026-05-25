@@ -1,0 +1,13 @@
+# Ignore data files (too large for GitHub)
+*.csv
+*.zip
+
+# Python caches
+__pycache__/
+*.pyc
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
